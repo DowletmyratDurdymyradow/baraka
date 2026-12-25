@@ -4,6 +4,8 @@ Baraka is a storefront and order-management application for a cross-border shopp
 
 [Visit the live storefront](https://barakabiz.com/)
 
+![Baraka homepage showing the order form and product catalog](https://raw.githubusercontent.com/DowletmyratDurdymyradow/portfolio/a82795fa65f9eb9af2ceebe992977f84ed8daec7/assets/work/baraka-1.webp)
+
 ## Customer experience
 
 - A mobile-friendly catalog with search, filters, and product pages.
